@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 I am a Senior Applied Scientist at [Amazon AWS AI](https://www.amazon.science/). 
-My research centers on natural language processing and deep graph learning, with a focus on advancing LLM and agent safety mechanisms, designing efficient LLM finetuning methodologies, and constructing knowledge graphs for reasoning. I received my Ph.D. from the Computer Science and Engineering Department, [University of Connecticut](https://uconn.edu/), advised by [Prof. Jinbo Bi](http://www.engr.uconn.edu/~jinbo/). I got my M.S. degree at Beijing University of Posts and Telecommunications (BUPT). 
+My research focuses on natural language processing and deep graph learning, particularly on advancing the safety and governance of LLMs and AI agents, developing efficient LLM fine-tuning methods, and building knowledge graphs to support reasoning. I received my Ph.D. from the Computer Science and Engineering Department, [University of Connecticut](https://uconn.edu/), advised by [Prof. Jinbo Bi](http://www.engr.uconn.edu/~jinbo/). I got my M.S. degree at Beijing University of Posts and Telecommunications (BUPT) and was also a visiting student at the University of Southern California (USC).
 <!--
 Before joining Amazon, I was a Research Scientist at JD AI Research. 
 I also have spent some time interning in MIT-IBM Watson AI Lab, IBM Thomas J. Watson Research Center, JD AI Research and University of Southern California.

@@ -222,7 +222,7 @@ International Journal of Distributed Sensor Networks (IJDSN), 2014.
 ## Professional Services
 
 ### Program Committee / Reviewer
-* Conferences: ACL, ICLR, ICML，NeurIPS, EMNLP, NAACL, AAAI, COLING, IJCAI, COLM, IJCAI, EACL, CIKM, ECML-PKDD, AMIA, ACL Rolling Review.
+* Conferences: ACL, ICLR, ICML, NeurIPS, EMNLP, NAACL, AAAI, COLING, IJCAI, COLM, IJCAI, EACL, CIKM, ECML-PKDD, AMIA, ACL Rolling Review.
 * Journals: IEEE Transactions on Neural Networks and Learning Systems (TNNLS); Transactions on Knowledge and Data Engineering (TKDE); Neurocomputing; Transactions on Audio, Speech, and Language Processing; Artificial Intelligence Review; Journal of Artificial Intelligence Research (JAIR); Journal of Chemical Information and Modeling (JCIM); IEEE/ACM Transactions on Computational Biology and Bioinformatics (TCBB); Journal of Health Information Science and Systems; ACS Omega; PLOS ONE.
 
 <!--

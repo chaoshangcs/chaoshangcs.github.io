@@ -103,7 +103,7 @@ others
 __[AgentPolicyForge: From Executable Environments to Policy Benchmarks and Adaptive Guards](https://arxiv.org/pdf/2610.28989)__  
 Chao Shang, Wanyu Du, Yi Zhang, Sandesh Swamy. arXiv, 2026
 
-__[FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal](https://arxiv.org/pdf/2611.33879)__ 
+__[FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal](https://arxiv.org/pdf/2611.33879)__  
 Hieu Man, Chao Shang, Rui Dong, Devang Kulshreshtha, Yanjun Qi, Sandesh Swamy. arXiv, 2026
 
 __[Relational Priors as Convergence Pressure in LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2608.03239)__  
